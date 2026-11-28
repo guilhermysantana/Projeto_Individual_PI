@@ -727,17 +727,43 @@ button:hover {
     font-size: 20px;
 }
 
+/* Carregamento da tela de login */
+
+.loading-div {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0;
+}
+
+#loading-gif {
+    width: 40px;
+    height: 40px;
+}
+
+/* Mensagens de erro do login */
+#div_erros_login {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    color: #eb352f;
+    font-size: 14px;
+    text-align: center;
+    margin: 10px 0;
+}
+
 /* Tela do Quiz*/
 
 .quiz {
     flex: 1;
-    padding: 100px 7vw 60px;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 100px 7vw 40px;
     font-family: Arial, sans-serif;
 }
 
 .quiz-caixa {
-    max-width: 700px;
-    margin: 0 auto;
     background-color: #1a1616;
     border: 1px solid #333;
     border-radius: 6px;
@@ -752,8 +778,8 @@ button:hover {
 .quiz-caixa h2 {
     font-family: Georgia, serif;
     font-size: 24px;
-    line-height: 1.4;
-    margin: 25px 0 20px;
+    color: #f0e0b8;
+    margin: 0 0 10px;
 }
 
 .quiz-texto {
@@ -762,46 +788,43 @@ button:hover {
     margin: 20px 0 25px;
 }
 
-.barra {
-    height: 6px;
-    background-color: #333;
-    border-radius: 3px;
-    margin-top: 12px;
+#perguntaDaQuestaoAtual {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 25px 0 20px;
 }
 
-.barra-cheia {
-    width: 0;
-    height: 100%;
-    background-color: red;
-    border-radius: 3px;
-    transition: width 0.3s;
+.flex-colunar {
+    display: flex;
+    flex-direction: column;
 }
 
-.opcao {
-    display: block;
-    margin-bottom: 12px;
-    cursor: pointer;
+.text-bold {
+    font-weight: bold;
 }
 
-.opcao input {
+.radio {
     display: none;
 }
 
-.opcao span {
+.option {
     display: block;
     padding: 14px 16px;
+    margin-bottom: 12px;
     background-color: #111;
     border: 1px solid #333;
     border-radius: 4px;
     line-height: 1.5;
+    cursor: pointer;
     transition: border-color 0.3s;
 }
 
-.opcao span:hover {
+.option:hover {
     border-color: red;
 }
 
-.opcao input:checked + span {
+.radio:checked+.option {
     border-color: red;
     background-color: #2a1414;
 }
@@ -841,11 +864,6 @@ button:hover {
     object-position: top;
     border: 1px solid #333;
     border-radius: 4px;
-}
-
-.resultado-topo h2 {
-    color: #f0e0b8;
-    margin: 0 0 10px;
 }
 
 .resultado-numeros {
