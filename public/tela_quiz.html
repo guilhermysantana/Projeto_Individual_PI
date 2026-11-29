@@ -6,14 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz de Honra</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/quiz.css">
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body onload="onloadEsconder()">
     <header class="header">
         <section>
             <div class="logo">
@@ -29,41 +28,50 @@
         </section>
     </header>
 
-    <div class="quiz">
+    <div id="pontuacaoEJogo" class="quiz">
 
-        <div class="quiz-caixa" id="telaInicio">
+        <div id="telaInicio" class="quiz-caixa">
             <p class="rotulo">QUIZ DE HONRA</p>
             <h1>De que lado você ficaria na gangue?</h1>
             <div class="linha"></div>
-            <p class="quiz-texto">São 10 dilemas do Velho Oeste. Em cada um, escolha o que você faria. Não existe resposta certa, só escolhas, e no final você descobre com qual personagem você mais se parece.</p>
-            <button class="botao-quiz" onclick="iniciarQuiz()">Começar</button>
+            <p class="quiz-texto">São 10 dilemas do Velho Oeste. Em cada um, escolha o que você faria. Não existe
+                resposta certa, só escolhas, e no final você descobre com qual personagem você mais se parece.</p>
+            <button id="btnIniciarQuiz" class="botao-quiz" onclick="iniciarQuiz()">INICIAR QUIZ</button>
         </div>
 
-        <div class="quiz-caixa" id="telaQuiz" style="display: none;">
-            <p class="rotulo">DILEMA <span id="numeroQuestao"></span> DE <span id="totalQuestoes"></span></p>
-            <div class="barra">
-                <div class="barra-cheia" id="barraProgresso"></div>
+        <div id="jogo" class="quiz-caixa">
+
+            <div id="infoQuestao">
+                <p class="rotulo">DILEMA <span id="spanNumeroDaQuestaoAtual"></span> DE <span id="qtdQuestoes"></span>
+                </p>
             </div>
 
-            <h2 id="textoPergunta"></h2>
+            <div id="perguntaDaQuestaoAtual">
+                <span id="spanQuestaoExibida" class="text-bold"></span>
+            </div>
 
-            <label class="opcao">
-                <input type="radio" name="opcao" id="ipt_opcaoA">
-                <span id="textoOpcaoA"></span>
-            </label>
-            <label class="opcao">
-                <input type="radio" name="opcao" id="ipt_opcaoB">
-                <span id="textoOpcaoB"></span>
-            </label>
-            <label class="opcao">
-                <input type="radio" name="opcao" id="ipt_opcaoC">
-                <span id="textoOpcaoC"></span>
-            </label>
+            <div id="opcoes" class="flex-colunar">
+                <span>
+                    <input type="radio" id="primeiraOpcao" name="option" class="radio" value="alternativaA" />
+                    <label for="primeiraOpcao" class="option" id="labelOpcaoUm"></label>
+                </span>
+                <span>
+                    <input type="radio" id="segundaOpcao" name="option" class="radio" value="alternativaB" />
+                    <label for="segundaOpcao" class="option" id="labelOpcaoDois"></label>
+                </span>
+                <span>
+                    <input type="radio" id="terceiraOpcao" name="option" class="radio" value="alternativaC" />
+                    <label for="terceiraOpcao" class="option" id="labelOpcaoTres"></label>
+                </span>
+            </div>
 
-            <button class="botao-quiz" id="botaoResponder" onclick="responder()">Próxima</button>
+            <div id="botoes">
+                <button id="btnSubmeter" class="botao-quiz" onclick="submeter()">Confirmar resposta</button>
+            </div>
+
         </div>
 
-        <div class="quiz-caixa" id="telaResultado" style="display: none;">
+        <div id="pontuacao" class="quiz-caixa">
             <p class="rotulo">SEU RESULTADO</p>
 
             <div class="resultado-topo">
@@ -71,29 +79,30 @@
                 <div>
                     <h2 id="nomePersonagem"></h2>
                     <div class="linha"></div>
-                    <p class="quiz-texto" id="descricaoPersonagem"></p>
+                    <p id="msgFinal" class="quiz-texto"></p>
                 </div>
             </div>
 
             <div class="resultado-numeros">
-                <div class="res-item">
+                <div>
                     <p class="res-titulo">SEU NÍVEL</p>
-                    <p class="res-valor" id="nivelResultado"></p>
+                    <p id="spanNivel" class="res-valor"></p>
                 </div>
-                <div class="res-item">
-                    <p class="res-titulo">PONTUAÇÃO</p>
-                    <p class="res-valor" id="pontuacaoResultado"></p>
+                <div>
+                    <p class="res-titulo">PONTUAÇÃO FINAL</p>
+                    <p class="res-valor"><span id="spanPontuacaoFinal"></span> / 20</p>
                 </div>
             </div>
 
-            <button class="botao-quiz" onclick="verDashboard()">Ver minha dashboard</button>
-            <button class="botao-quiz botao-claro" onclick="refazerQuiz()">Refazer o quiz</button>
+            <button id="btnVerDashboard" class="botao-quiz" onclick="verDashboard()">Ver dashboard</button>
+            <button id="btnTentarNovamente" class="botao-quiz botao-claro" onclick="tentarNovamente()">Tentar novamente</button>
         </div>
 
     </div>
 
     <footer class="footer">
-        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São Paulo Tech School</p>
+        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São
+            Paulo Tech School</p>
     </footer>
 
     <script src="js/sessao.js"></script>
