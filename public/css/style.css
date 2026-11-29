@@ -916,6 +916,16 @@ body.tela-cadastro {
     margin: 0;
 }
 
+body.tela-quiz {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../assets/back-quiz.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
 /*Tela da dashboard*/
 
 .body-dash {
@@ -952,9 +962,7 @@ body.tela-cadastro {
     gap: 20px;
     padding: 12px 18px;
     border-radius: 6px;
-    background-image:
-        linear-gradient(90deg, rgba(10, 5, 5, 0.95) 0%, rgba(10, 5, 5, 0.75) 50%, rgba(120, 0, 0, 0.35) 100%),
-        url("../assets/background.jpg");
+    
     background-size: cover;
     background-position: center;
 }
