@@ -1172,3 +1172,115 @@ body.tela-cadastro {
     font-size: 13px;
     margin: 0;
 }
+
+/*Tela de perfil*/
+
+.perfil {
+    flex: 1;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 100px 7vw 40px;
+    font-family: Arial, sans-serif;
+}
+
+.perfil-caixa {
+    background-color: #1a1616;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.perfil-caixa h1 {
+    font-size: 30px;
+    margin: 10px 0 15px;
+}
+
+.perfil-caixa h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #f0e0b8;
+    margin: 0 0 15px;
+}
+
+.perfil-topo {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.perfil-topo img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid #333;
+    border-radius: 4px;
+}
+
+.dado-titulo {
+    color: #b8a98f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 20px 0 6px;
+}
+
+.perfil-topo .dado-titulo {
+    margin-top: 10px;
+}
+
+.dado-valor {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #f0e0b8;
+    margin: 0;
+}
+
+.perfil-botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.botao-quiz-perfil,
+.botao-dashboard-perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    height: 45px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 0 8px;
+    color: #fff;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border: 1px solid #a52a2a;
+    border-radius: 4px;
+    text-align: center;
+    transition: 0.3s;
+    position: relative;
+    top: 0;
+    transform: none;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.botao-quiz-perfil {
+    background-color: #8b1e1e;
+}
+
+.botao-dashboard-perfil {
+    background-color: #292323;
+}
+
+.botao-quiz-perfil:hover,
+.botao-dashboard-perfil:hover {
+    background-color: #a52a2a;
+}

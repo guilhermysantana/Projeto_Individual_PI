@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <div class="logo">
+                <a href="index.html">Red <span class="logo-red">Dead</span> Web</a>
+            </div>
+            <nav class="nav-links">
+                <a href="tela_historia.html">HISTORIA</a>
+                <a href="tela_quiz.html">QUIZ DE HONRA</a>
+                <a href="tela_reflexao.html">REFLEXÃO</a>
+                <a href="tela_login.html" class="entrar" id="linkPerfil">ENTRAR</a>
+                <a href="#" class="entrar" id="linkSair" onclick="limparSessao()" style="display: none;">SAIR</a>
+            </nav>
+        </section>
+    </header>
+
+    <div class="perfil">
+
+        <div class="perfil-caixa">
+            <p class="rotulo">SEU PERFIL</p>
+            <h1 id="spanNome"></h1>
+            <div class="linha"></div>
+            <p class="dado-titulo">E-MAIL</p>
+            <p class="dado-valor" id="spanEmail"></p>
+        </div>
+
+        <div class="perfil-caixa">
+            <p class="rotulo">ÚLTIMO RESULTADO NO QUIZ</p>
+            <div class="perfil-topo">
+                <img id="imgPersonagem" src="assets/perfil.jpg" alt="">
+                <div>
+                    <h2 id="nomePersonagem">Carregando...</h2>
+
+                    <p class="dado-titulo">NÍVEL</p>
+                    <p class="dado-valor" id="spanNivel">-</p>
+
+                    <p class="dado-titulo">PONTUAÇÃO</p>
+                    <p class="dado-valor" id="spanPontuacao">-</p>
+
+                    <p class="dado-titulo">CONCLUÍDO EM</p>
+                    <p class="dado-valor" id="spanData">-</p>
+                </div>
+            </div>
+            <div class="perfil-botoes">
+                <a href="tela_quiz.html" class="botao-quiz-perfil">
+                    FAZER QUIZ
+                </a>
+                <a href="tela_dashboard.html" class="botao-dashboard-perfil">
+                    VISUALIZAR DASHBOARD
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK
+            @ São Paulo Tech School</p>
+    </footer>
+
+    <script src="js/sessao.js"></script>
+    <script>validarSessao()</script>
+    <script src="js/perfil.js"></script>
+</body>
+
+</html>
