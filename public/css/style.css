@@ -741,7 +741,6 @@ button:hover {
     height: 40px;
 }
 
-/* Mensagens de erro do login */
 #div_erros_login {
     display: none;
     justify-content: center;
@@ -884,5 +883,279 @@ button:hover {
     font-family: Georgia, serif;
     font-size: 24px;
     color: #f0e0b8;
+    margin: 0;
+}
+
+/*Tela da dashboard*/
+.body-dash {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.pagina-dash {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    padding: 62px 2vw 8px;
+    font-family: Arial, sans-serif;
+}
+
+.dash {
+    flex: 1;
+    min-height: 0;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #140f0f;
+    border: 1px solid #7a1a1a;
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.hero-dash {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 18px;
+    border-radius: 6px;
+    background-image:
+        linear-gradient(90deg, rgba(10, 5, 5, 0.95) 0%, rgba(10, 5, 5, 0.75) 50%, rgba(120, 0, 0, 0.35) 100%),
+        url("../assets/background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-dash img {
+    width: 170px;
+    height: 115px;
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #7a1a1a;
+    border-radius: 4px;
+}
+
+.hero-texto {
+    max-width: 800px;
+}
+
+.hero-texto .rotulo {
+    margin: 0;
+}
+
+.hero-texto h1 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin: 4px 0 8px;
+}
+
+.rotulo-personagem {
+    margin-top: 6px;
+}
+
+.hero-texto h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #f0e0b8;
+    margin: 2px 0 4px;
+}
+
+.hero-texto .linha {
+    margin-bottom: 6px;
+}
+
+.descricao {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 0 4px;
+}
+
+.aviso {
+    color: #b8a98f;
+    font-size: 11px;
+    margin: 0;
+}
+
+.botao-refazer {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    width: auto;
+    padding: 10px 20px;
+    margin: 0;
+    border-radius: 2px;
+}
+
+.botao-refazer:hover {
+    background-color: #8b0000;
+    color: white;
+}
+
+.kpis {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.kpi {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 18px;
+    background-color: #120d0d;
+    border: 1px solid #7a1a1a;
+    border-radius: 4px;
+}
+
+.kpi-icone {
+    width: 56px;
+    font-size: 28px;
+    color: red;
+    text-align: center;
+    margin: 0;
+}
+
+.kpi-titulo {
+    color: #b8a98f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 0 0 4px;
+}
+
+.kpi-valor {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: #f0e0b8;
+    margin: 0;
+}
+
+.graficos {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    gap: 12px;
+}
+
+.grafico-caixa {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background-color: #120d0d;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 12px 18px;
+}
+
+.grafico-cabecalho {
+    border-left: 3px solid red;
+    padding-left: 12px;
+    margin-bottom: 8px;
+}
+
+.grafico-cabecalho h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0 0 4px;
+}
+
+.grafico-sub {
+    color: #b8a98f;
+    font-size: 13px;
+    margin: 0;
+}
+
+.grafico-area {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+}
+
+.indice-centro {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.indice-numero {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: red;
+    margin: 0;
+}
+
+.indice-nivel {
+    color: #b8a98f;
+    font-size: 11px;
+    margin: 4px 0 0;
+}
+
+.sem-dado {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #5c5650;
+    margin: 0;
+}
+
+.areas {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    gap: 16px;
+}
+
+.grafico-polar {
+    flex: none;
+    width: 60%;
+}
+
+.legenda {
+    width: 40%;
+    align-self: center;
+}
+
+.legenda-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.legenda-cor {
+    width: 26px;
+    height: 14px;
+    border-radius: 2px;
+}
+
+.legenda-nome {
+    font-weight: bold;
+}
+
+.legenda-valor {
+    margin-left: auto;
+    color: #b8a98f;
+}
+
+.dash-rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 8px;
+    border-top: 1px solid #333;
+}
+
+.frase {
+    font-size: 13px;
     margin: 0;
 }

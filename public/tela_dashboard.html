@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
+</head>
+
+<body class="body-dash">
+    <header class="header">
+        <section>
+            <div class="logo">
+                <a href="index.html">Red <span class="logo-red">Dead</span> Web</a>
+            </div>
+            <nav class="nav-links">
+                <a href="tela_historia.html">HISTORIA</a>
+                <a href="tela_quiz.html">QUIZ DE HONRA</a>
+                <a href="tela_reflexao.html">REFLEXÃO</a>
+                <a href="tela_login.html" class="entrar" id="linkPerfil">ENTRAR</a>
+                <a href="#" class="entrar" id="linkSair" onclick="limparSessao()" style="display: none;">SAIR</a>
+            </nav>
+        </section>
+    </header>
+
+    <div class="pagina-dash">
+        <div class="dash">
+
+            <div class="hero-dash">
+                <img id="imgPersonagem" src="assets/favicon.png" alt="">
+
+                <div class="hero-texto">
+                    <p class="rotulo">SEU DESEMPENHO NO SITE</p>
+                    <h1>Resultado do Quiz de Honra</h1>
+
+                    <p class="rotulo rotulo-personagem">SEU PERSONAGEM</p>
+                    <h2 id="nomePersonagem">Carregando...</h2>
+                    <div class="linha"></div>
+                    <p class="descricao" id="descPersonagem"></p>
+                </div>
+
+                <button class="botao-refazer" onclick="refazerQuiz()">Refazer o quiz</button>
+            </div>
+
+            <div class="kpis">
+                <div class="kpi">
+                    <p class="kpi-icone">★</p>
+                    <div>
+                        <p class="kpi-titulo">SEU NÍVEL</p>
+                        <p class="kpi-valor" id="kpiNivel">-</p>
+                    </div>
+                </div>
+                <div class="kpi">
+                    <p class="kpi-icone">▂▄▆</p>
+                    <div>
+                        <p class="kpi-titulo">PONTUAÇÃO (DE 0 A 20)</p>
+                        <p class="kpi-valor" id="kpiPontuacao">-</p>
+                    </div>
+                </div>
+                <div class="kpi">
+                    <p class="kpi-icone">≈</p>
+                    <div>
+                        <p class="kpi-titulo">MÉDIA DE TODOS USUÁRIOS 
+                            (DE 0 A 20)</p>
+                        <p class="kpi-valor" id="kpiMediaGeral">-</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="graficos">
+
+                <div class="grafico-caixa">
+                    <div class="grafico-cabecalho">
+                        <h3>Índice de honra</h3>
+                        <p class="grafico-sub">Quanto da escala você preencheu.</p>
+                    </div>
+                    <div class="grafico-area">
+                        <canvas id="myChartCanvasIndice"></canvas>
+                        <div class="indice-centro">
+                            <p class="indice-numero" id="textoIndice"></p>
+                            <p class="indice-nivel" id="textoNivel"></p>
+                        </div>
+                        <p class="sem-dado" id="semDadoIndice">Nenhum dado disponível</p>
+                    </div>
+                </div>
+
+                <div class="grafico-caixa">
+                    <div class="grafico-cabecalho">
+                        <h3>Áreas de honra</h3>
+                        <p class="grafico-sub">Pontos de cada área no seu último resultado.</p>
+                    </div>
+                    <div class="areas">
+                        <div class="grafico-area grafico-polar">
+                            <canvas id="myChartCanvasAreas"></canvas>
+                            <p class="sem-dado" id="semDadoAreas">Nenhum dado disponível</p>
+                        </div>
+                        <div class="legenda" id="legenda"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="dash-rodape">
+                <p class="frase" id="fraseFinal"></p>
+                <p class="aviso" id="dataConclusao"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São Paulo Tech School</p>
+    </footer>
+
+    <script src="js/sessao.js"></script>
+    <script>validarSessao()</script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
