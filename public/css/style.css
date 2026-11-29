@@ -114,6 +114,24 @@ body {
     color: rgba(255, 0, 0, 0.468);
 }
 
+.avatar-menu {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+#linkPerfil {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#nomeUsuario {
+    text-transform: uppercase;
+}
+
 @media (max-width: 800px) {
     .header {
         font-size: 12px;
@@ -151,7 +169,7 @@ body {
 
 .section-content {
     background-image:
-        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), url("../assets/background.jpg");
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), url("../assets/back.jpg");
     background-size: cover;
     background-position: center;
     min-height: 100vh;
@@ -1283,4 +1301,15 @@ body.tela-cadastro {
 .botao-quiz-perfil:hover,
 .botao-dashboard-perfil:hover {
     background-color: #a52a2a;
+}
+
+body.tela-perfil {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../assets/back-perfil.jpg");
+
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
