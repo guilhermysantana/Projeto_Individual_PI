@@ -12,7 +12,7 @@ const textos = [
     'Um caçador habilidoso, calmo e reservado. Apesar de ser um membro relativamente novo, destaca-se por sua forte bússola moral, tornando-se um dos aliados mais confiáveis nos momentos de crise.',
     'Uma mulher forte e pragmática que cresceu na gangue. Seu único objetivo é convencer John a abandonar a vida de fora da lei para que possam criar seu filho em paz e segurança.',
     'O filho pequeno de John e Abigail, criado na estrada cercado por fora da lei. Ele representa a inocência no meio do caos e é a principal motivação para os sacrifícios feitos pelos adultos ao seu redor',
-    
+
 ]
 
 let posicao = 0
@@ -138,3 +138,94 @@ function anteriorCidade() {
 }
 
 mostrarCidades()
+
+// Grafico estatico das missões
+
+const contextoMissoes = document
+    .getElementById('graficoMissoes')
+    .getContext('2d');
+
+new Chart(contextoMissoes, {
+    type: 'bar',
+
+    data: {
+        labels: [
+            'Cap. 1',
+            'Cap. 2',
+            'Cap. 3',
+            'Cap. 4',
+            'Cap. 5',
+            'Cap. 6',
+            'Epil. 1',
+            'Epil. 2'
+        ],
+
+        datasets: [
+            {
+                label: 'Principais',
+                data: [9, 24, 17, 15, 7, 16, 10, 7],
+                backgroundColor: '#ed0000',
+                borderRadius: 4,
+                barPercentage: 0.85
+            },
+            {
+                label: 'Secundárias',
+                data: [4, 22, 14, 10, 2, 8, 6, 8],
+                backgroundColor: '#f5dfbd',
+                borderRadius: 4,
+                barPercentage: 0.85
+            }
+        ]
+    },
+
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+
+        plugins: {
+            legend: {
+                position: 'bottom',
+                labels: {
+                    color: '#f0e0b8',
+                    font: {
+                        family: 'Georgia',
+                        size: 14
+                    },
+                    usePointStyle: true,
+                    pointStyle: 'rect'
+                }
+            },
+
+            tooltip: {
+                enabled: true
+            }
+        },
+
+        scales: {
+            x: {
+                ticks: {
+                    color: '#b8a98f'
+                },
+                grid: {
+                    color: 'rgba(120, 100, 80, 0.15)',
+                    borderDash: [3, 3]
+                }
+            },
+
+            y: {
+                beginAtZero: true,
+                max: 24,
+
+                ticks: {
+                    stepSize: 6,
+                    color: '#b8a98f'
+                },
+
+                grid: {
+                    color: 'rgba(120, 100, 80, 0.2)',
+                    borderDash: [3, 3]
+                }
+            }
+        }
+    }
+});

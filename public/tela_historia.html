@@ -199,7 +199,6 @@
             <p id="contadorCidades"></p>
         </div>
     </section>
-    <script src="js/historia.js"></script>
 
     <section class="section-historia">
 
@@ -319,8 +318,38 @@
             </div>
 
         </div>
+    </section>
+
+
+    <section class="progresso-missoes">
+
+        <h2>Progresso de Missões por Capítulo</h2>
+
+        <div class="missoes-kpis">
+
+            <div class="missao-kpi">
+                <p>MISSÕES PRINCIPAIS</p>
+                <h3>105</h3>
+            </div>
+
+            <div class="missao-kpi">
+                <p>MISSÕES SECUNDÁRIAS</p>
+                <h3>74</h3>
+            </div>
+
+            <div class="missao-kpi">
+                <p>CAPÍTULOS + EPÍLOGOS</p>
+                <h3>8</h3>
+            </div>
+
+        </div>
+
+        <div class="grafico-missoes">
+            <canvas id="graficoMissoes"></canvas>
+        </div>
 
     </section>
+
 
     <footer class="footer">
         <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São
@@ -328,6 +357,8 @@
             Tech School</p>
     </footer>
     <script src="js/sessao.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/historia.js"></script>
     <script>
         mostrarUsuario();
     </script>
