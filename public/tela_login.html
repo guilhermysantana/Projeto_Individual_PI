@@ -24,9 +24,13 @@
 
       <nav class="nav-links">
         <a href="tela_historia.html">HISTORIA</a>
-        <a href="tela_quiz.html">QUIZ DE HONRA</a>
+        <a href="tela_quiz.html">QUIZ</a>
         <a href="tela_reflexao.html">REFLEXÃO</a>
-        <a href="tela_login.html" class="entrar" id="linkPerfil">ENTRAR</a>
+        <a href="tela_login.html" class="entrar" id="linkEntrar">ENTRAR</a>
+        <a href="tela_perfil.html" class="entrar" id="linkPerfil" style="display: none;">
+          <span id="nomeUsuario"></span>
+          <img src="assets/avatar.png" class="avatar-menu" alt="Avatar">
+        </a>
         <a href="#" class="entrar" id="linkSair" onclick="limparSessao()" style="display: none;">SAIR</a>
       </nav>
     </section>
@@ -70,7 +74,11 @@
       - CCOK @ São Paulo Tech School
     </p>
   </footer>
+
   <script src="js/sessao.js"></script>
+  <script>
+    mostrarUsuario();
+  </script>
   <script src="js/login.js"></script>
 </body>
 

@@ -1,10 +1,8 @@
 function mostrarUsuario() {
     if (sessionStorage.EMAIL_USUARIO != undefined) {
         linkEntrar.style.display = "none";
-
-        linkPerfil.style.display = "inline";
-        linkPerfil.innerHTML = sessionStorage.NOME_USUARIO;
-
+        linkPerfil.style.display = "inline-flex";
+        nomeUsuario.innerHTML = sessionStorage.NOME_USUARIO;
         linkSair.style.display = "inline";
     } else {
         linkEntrar.style.display = "inline";

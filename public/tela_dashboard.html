@@ -18,11 +18,16 @@
             <div class="logo">
                 <a href="index.html">Red <span class="logo-red">Dead</span> Web</a>
             </div>
+
             <nav class="nav-links">
                 <a href="tela_historia.html">HISTORIA</a>
-                <a href="tela_quiz.html">QUIZ DE HONRA</a>
+                <a href="tela_quiz.html">QUIZ</a>
                 <a href="tela_reflexao.html">REFLEXÃO</a>
-                <a href="tela_login.html" class="entrar" id="linkPerfil">ENTRAR</a>
+                <a href="tela_login.html" class="entrar" id="linkEntrar">ENTRAR</a>
+                <a href="tela_perfil.html" class="entrar" id="linkPerfil" style="display: none;">
+                    <span id="nomeUsuario"></span>
+                    <img src="assets/avatar.png" class="avatar-menu" alt="Avatar">
+                </a>
                 <a href="#" class="entrar" id="linkSair" onclick="limparSessao()" style="display: none;">SAIR</a>
             </nav>
         </section>
@@ -56,7 +61,7 @@
                     </div>
                 </div>
                 <div class="kpi">
-                    <p class="kpi-icone">▂▄▆</p>
+                    <p class="kpi-icone">▂▆</p>
                     <div>
                         <p class="kpi-titulo">PONTUAÇÃO (DE 0 A 20)</p>
                         <p class="kpi-valor" id="kpiPontuacao">-</p>
@@ -65,7 +70,7 @@
                 <div class="kpi">
                     <p class="kpi-icone">≈</p>
                     <div>
-                        <p class="kpi-titulo">MÉDIA DE TODOS USUÁRIOS 
+                        <p class="kpi-titulo">MÉDIA DE TODOS USUÁRIOS
                             (DE 0 A 20)</p>
                         <p class="kpi-valor" id="kpiMediaGeral">-</p>
                     </div>
@@ -114,11 +119,15 @@
     </div>
 
     <footer class="footer">
-        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São Paulo Tech School</p>
+        <p>Feito por <a href="https://github.com/guilhermysantana" target="_blank">Guilhermy Santana</a> - CCOK @ São
+            Paulo Tech School</p>
     </footer>
 
     <script src="js/sessao.js"></script>
-    <script>validarSessao()</script>
+    <script>
+        validarSessao();
+        mostrarUsuario();
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="js/dashboard.js"></script>
 </body>
