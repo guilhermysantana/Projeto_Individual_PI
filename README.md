@@ -26,22 +26,22 @@
 ## 📷 Imagens do projeto
 
 ### Página inicial
-<img src="assets/readme/home.png" alt="Página inicial" width="800">
+<img src="public/assets/readme/logo.png" alt="Página inicial" width="800">
 
 ### História
-<img src="assets/readme/historia.png" alt="Página de história" width="800">
-<img src="assets/readme/historia1.png" alt="Página de história" width="800">
-<img src="assets/readme/historia2.png" alt="Página de história" width="800">
+<img src="public/assets/readme/historia.png" alt="Página de história" width="800">
+<img src="public/assets/readme/historia1.png" alt="Página de história" width="800">
+<img src="public/assets/readme/historia2.png" alt="Página de história" width="800">
 
 ### Quiz de Honra
-<img src="assets/readme/quiz.png" alt="Quiz de Honra" width="800">
-<img src="assets/readme/quiz1.png" alt="Quiz de Honra" width="800">
+<img src="public/assets/readme/quiz.png" alt="Quiz de Honra" width="800">
+<img src="public/assets/readme/quiz1.png" alt="Quiz de Honra" width="800">
 
 ### Perfil do usuário
-<img src="assets/readme/perfil.png" alt="Perfil do usuário" width="800">
+<img src="public/assets/readme/perfil.png" alt="Perfil do usuário" width="800">
 
 ### Dashboard
-<img src="assets/readme/dashboard.png" alt="Dashboard" width="800">
+<img src="public/assets/readme/dashboard.png" alt="Dashboard" width="800">
 
 ---
 
