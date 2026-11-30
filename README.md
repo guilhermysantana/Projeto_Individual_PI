@@ -1,6 +1,6 @@
 # RED DEAD WEB
 
-<img src="assets/readme/logo.png" alt="Red Dead Web" width="500">
+<img src="public/assets/readme/logo.png" alt="Red Dead Web" width="500">
 
 > Red Dead Web é meu projeto individual desenvolvido durante o 1º semestre de Ciência da Computação na São Paulo Tech School. O projeto tem como inspiração o universo de Red Dead Redemption 2, trazendo informações sobre o jogo, sua história e seus personagens, além de uma experiência interativa por meio de um Quiz de Honra e uma dashboard de desempenho. O objetivo é aplicar os conceitos de desenvolvimento web, programação e banco de dados aprendidos durante o semestre.
 
@@ -26,7 +26,7 @@
 ## 📷 Imagens do projeto
 
 ### Página inicial
-<img src="public/assets/readme/logo.png" alt="Página inicial" width="800">
+<img src="public/assets/readme/home.png" alt="Página inicial" width="800">
 
 ### História
 <img src="public/assets/readme/historia.png" alt="Página de história" width="800">
