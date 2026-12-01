@@ -85,7 +85,7 @@ function preencherResumo(ultimo) {
 
 function plotarGraficoIndice(ultimo) {
 
-    const indice = ultimo.pontuacao / 20 * 100;
+    const indice = (ultimo.pontuacao / 20 * 100).toFixed(2);
 
     textoIndice.innerHTML = indice + '%';
     textoNivel.innerHTML = ultimo.nivel.toUpperCase();
